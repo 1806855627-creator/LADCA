@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this protocol, the evaluation harness, or the LADCA method, please cite the paper."
+title: "LADCA: Language-Aware Dual-Stage Calibration for Mitigating Language Preference in Multilingual Retrieval"
+type: software
+authors:
+  - family-names: Ma
+    given-names: Longxuan
+  - family-names: Yang
+    given-names: Ying
+  - family-names: Du
+    given-names: Zekai
+  - family-names: Huang
+    given-names: Yuxin
+# TODO: replace with the public repository URL before the first push.
+repository-code: "https://github.com/<org>/LADCA"
+license: MIT
+abstract: >-
+  Public reproduction protocol and evaluation harness for LADCA, a two-stage
+  language-aware calibration method that mitigates language preference in
+  multilingual retrieval on top of a frozen retrieval backbone. This artifact
+  releases the data layout, embedding caches, negative and anchor manifests,
+  evaluation code, metrics and reference numbers. The Stage I/II modules and
+  checkpoints are distributed separately.
+keywords:
+  - multilingual retrieval
+  - language preference
+  - calibration
+  - reproducibility
+  - information retrieval
+preferred-citation:
+  type: article
+  title: "LADCA: Language-Aware Dual-Stage Calibration for Mitigating Language Preference in Multilingual Retrieval"
+  authors:
+    - family-names: Ma
+      given-names: Longxuan
+    - family-names: Yang
+      given-names: Ying
+    - family-names: Du
+      given-names: Zekai
+    - family-names: Huang
+      given-names: Yuxin
+  year: 2027
+  note: "Under review"

@@ -1,0 +1,53 @@
+# datasets and derived artefacts
+data/
+cache/
+runs/
+.smoke/
+*.npy
+*.npz
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.faiss
+
+# evaluation / training output
+*.jsonl
+eval_*.json
+eval_*.md
+*.log
+
+# environments
+.venv/
+venv/
+env/
+.tmp/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# secrets and machine-local files
+.env
+.env.*
+*.pem
+*.key
+netrc
+.aws/
+.wandb/
+.cache/
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# large media that should go through a release, not a commit
+*.zip
+*.tar.gz

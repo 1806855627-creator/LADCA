@@ -1,0 +1,13 @@
+# Core harness: NumPy is the only hard requirement for data preparation,
+# caching, manifests and evaluation.
+numpy>=1.24
+
+# Frozen backbone encoding (examples/backbone_encoder.py) and training.
+# Install the CUDA build matching your driver, e.g.
+#   pip install torch --index-url https://download.pytorch.org/whl/cu121
+torch>=2.1
+sentence-transformers>=2.7
+
+# Optional: only needed for `01_prepare_data.py --source hf`.
+# `datasets>=2.18` is required; the streaming loader is used for corpora.
+datasets>=2.18
